@@ -1,0 +1,1 @@
+Manual, Drivers, Sofware, Games Settings and FAQ on [The Official Thrustmaster Technical Support Website](https://support.thrustmaster.com/en/product/hotaswarthog-en/)
