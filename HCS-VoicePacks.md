@@ -1,0 +1,1 @@
+If you have any  question about how to use HCS, please visit the [HCS Official Forum](http://forum.hcsvoicepacks.com/)
