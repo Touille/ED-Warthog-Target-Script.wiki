@@ -1,1 +1,1 @@
-[Elite Dangerous Official Forum](https://forums.frontier.co.uk/)
+If you have any  question about Elite Dangerous, please visit the [Elite Dangerous Official Forum](https://forums.frontier.co.uk/)
